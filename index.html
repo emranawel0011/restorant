@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17352d" />
+    <title>Savoria | Ethiopian & Mediterranean Dining</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="apple-touch-icon" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">Free delivery on orders over 1,200 ETB <span>·</span> Open today until 11:00 PM</div>
+
+    <header class="header" id="header">
+      <a class="brand" href="#" data-page="home" aria-label="Savoria home">
+        <span class="brand-mark">S</span>
+        <span>SAVORIA</span>
+      </a>
+      <nav class="nav">
+        <button class="nav-link active" data-page="home">Home</button>
+        <button class="nav-link" data-page="menu">Menu</button>
+        <button class="nav-link" data-page="orders">Track Order</button>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="accountButton" aria-label="Account">
+          <svg viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/></svg>
+        </button>
+        <button class="cart-button" id="cartButton">
+          <svg viewBox="0 0 24 24"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H6M10 20a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM19 20a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg>
+          <span>Cart</span>
+          <strong id="cartCount">0</strong>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page active" id="homePage">
+        <section class="hero">
+          <div class="hero-content">
+            <p class="eyebrow">ETHIOPIAN SOUL · MODERN TABLE</p>
+            <h1>Where every bite<br /><em>feels like home.</em></h1>
+            <p class="hero-copy">Thoughtfully prepared dishes, vibrant ingredients, and the warmth of Ethiopian hospitality.</p>
+            <div class="hero-actions">
+              <button class="primary-button" data-page="menu">Order now <span>→</span></button>
+              <button class="text-button" id="exploreButton">Explore our menu</button>
+            </div>
+          </div>
+          <div class="hero-image-wrap">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=88" alt="A colorful spread of fresh dishes" />
+            <div class="rating-badge">
+              <div class="stars">★★★★★</div>
+              <strong>4.9</strong>
+              <span>1,200+ happy diners</span>
+            </div>
+            <div class="floating-dish">
+              <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=300&q=85" alt="Signature dish" />
+              <div><span>Chef's choice</span><strong>Doro Wot</strong></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="category-section">
+          <div class="section-heading">
+            <div><p class="eyebrow">OUR MENU</p><h2>Crave it. We make it.</h2></div>
+            <button class="outline-button" data-page="menu">View full menu <span>→</span></button>
+          </div>
+          <div class="category-grid" id="categoryGrid"></div>
+        </section>
+
+        <section class="featured-section">
+          <div class="section-heading">
+            <div><p class="eyebrow">MOST LOVED</p><h2>Guest favorites</h2></div>
+            <div class="carousel-controls"><button id="prevDish">←</button><button id="nextDish">→</button></div>
+          </div>
+          <div class="dish-grid" id="featuredGrid"></div>
+        </section>
+
+        <section class="story-section">
+          <div class="story-image">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Warm restaurant dining room" />
+          </div>
+          <div class="story-content">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>Made from tradition,<br /><em>served with heart.</em></h2>
+            <p>For over 15 years, Savoria has brought the spirit of Ethiopian gathering tables to Addis Ababa. We cook with time-honored spices, local ingredients, and genuine care.</p>
+            <button class="text-button dark" id="storyButton">Discover our story <span>→</span></button>
+          </div>
+        </section>
+
+        <section class="review-section">
+          <p class="eyebrow">WHAT THEY SAY</p>
+          <h2>Kind words, full hearts.</h2>
+          <div class="review-grid">
+            <article><div class="stars">★★★★★</div><p>“The Doro Wot arrived perfectly warm. Rich, aromatic, and clearly made with care.”</p><footer><span class="avatar">LM</span><div><strong>Liya M.</strong><small>Verified customer</small></div></footer></article>
+            <article><div class="stars">★★★★★</div><p>“Our go-to for family dinner. Beautiful presentation and wonderfully generous portions.”</p><footer><span class="avatar">SK</span><div><strong>Samuel K.</strong><small>Verified customer</small></div></footer></article>
+            <article><div class="stars">★★★★★</div><p>“Fast delivery, excellent service, and the tibs are genuinely exceptional.”</p><footer><span class="avatar">AH</span><div><strong>Helen A.</strong><small>Verified customer</small></div></footer></article>
+          </div>
+        </section>
+      </section>
+
+      <section class="page menu-page" id="menuPage">
+        <div class="menu-hero">
+          <p class="eyebrow">FULL MENU</p>
+          <h1>Find your <em>favorite.</em></h1>
+        </div>
+        <div class="menu-toolbar">
+          <div class="menu-categories" id="menuCategories"></div>
+          <label class="search-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="menuSearch" type="search" placeholder="Search dishes" /></label>
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </section>
+
+      <section class="page" id="ordersPage">
+        <div class="tracking-wrap">
+          <div class="tracking-header"><p class="eyebrow">LIVE ORDER</p><h1>Track your order</h1></div>
+          <div class="tracking-card">
+            <div class="order-summary">
+              <div><span>ORDER</span><strong id="trackOrderNo">No active order</strong></div>
+              <div><span>ESTIMATED DELIVERY</span><strong id="trackEta">Place an order to see updates</strong></div>
+              <div><span>STATUS</span><strong id="trackStatus">—</strong></div>
+            </div>
+            <div class="tracking-progress" id="trackingProgress" hidden>
+              <div class="progress-line"><span id="progressFill"></span></div>
+              <div class="track-step complete"><i>✓</i><span>Order placed</span></div>
+              <div class="track-step complete"><i>✓</i><span>Confirmed</span></div>
+              <div class="track-step active"><i>3</i><span>Preparing</span></div>
+              <div class="track-step"><i>4</i><span>Out for delivery</span></div>
+              <div class="track-step"><i>5</i><span>Delivered</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="footer-brand"><a class="brand light" href="#"><span class="brand-mark">S</span><span>SAVORIA</span></a><p>Tradition, gathered around<br />your table.</p></div>
+      <div><h4>Explore</h4><button data-page="menu">Our menu</button><button data-page="home" data-scroll="story">Our story</button><button data-page="orders">Track order</button></div>
+      <div><h4>Visit</h4><p>Bole Road, Addis Ababa</p><p>Mon–Sun · 11 AM–11 PM</p><p>+251 911 234 567</p></div>
+      <div><h4>Follow</h4><div class="socials"><button>ig</button><button>f</button><button>in</button></div></div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+      <div class="drawer-header"><div><p class="eyebrow">YOUR ORDER</p><h2>Shopping cart</h2></div><button class="close-button" id="closeCart">×</button></div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer" id="cartFooter"></div>
+    </aside>
+
+    <div class="modal" id="productModal" role="dialog" aria-modal="true">
+      <button class="close-button modal-close" id="closeModal">×</button>
+      <div id="modalContent"></div>
+    </div>
+
+    <div class="toast" id="toast"><span id="toastIcon">✓</span><div><strong id="toastTitle">Added to cart</strong><small id="toastText">Item ready for checkout</small></div></div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="supabase.js"></script>
+    <script src="app.js?v=6"></script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savoria Kitchen</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="roles.css" />
+  </head>
+  <body data-role="chef">
+    <section class="staff-gate" id="staffGate" aria-live="polite"></section>
+    <aside class="role-sidebar">
+      <a class="brand dashboard-brand" href="index.html"><span class="brand-mark">S</span><span>SAVORIA</span></a>
+      <nav><span class="sidebar-label">KITCHEN</span><a class="dash-link active" href="#"><span>▦</span>Live queue</a></nav>
+      <a class="dash-link logout" href="index.html"><span>↗</span>Customer site</a>
+    </aside>
+    <main class="role-main">
+      <header class="role-header"><div><p>Kitchen staff</p><h1>Live order queue</h1></div><button id="enableNotifications" class="role-action">Enable alerts</button></header>
+      <button id="staffLogout" class="role-action logout-button">Sign out</button>
+      <section class="kitchen-summary"><article><span>New</span><strong id="chefNewCount">0</strong></article><article><span>Preparing</span><strong id="chefPreparingCount">0</strong></article><article><span>Ready</span><strong id="chefReadyCount">0</strong></article></section>
+      <section class="kitchen-grid" id="kitchenGrid"></section>
+    </main>
+    <div class="role-toast" id="roleToast"></div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="supabase.js"></script>
+    <script src="role.js?v=3"></script>
+  </body>
+</html>
